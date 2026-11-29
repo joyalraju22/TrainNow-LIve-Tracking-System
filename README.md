@@ -55,4 +55,4 @@ The React frontend sends requests to the Express.js backend, which reads and sav
 6. Open the app at `http://localhost:3000`
 
 -> Author
-Joyal Raju N |  | joyalraju402@gmail.com
+Joyal Raju N | https://www.linkedin.com/in/joyal-raju-/ | joyalraju402@gmail.com
