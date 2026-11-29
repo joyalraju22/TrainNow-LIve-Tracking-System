@@ -1,0 +1,72 @@
+\chapter{IMPLEMENTATION}
+
+\section{Frontend Architecture (React)}
+The user interface is built using \textbf{React}, focusing on a component-based architecture. This ensures reusability and efficiency.
+
+\subsection{Real-time Map Integration}
+The \texttt{RouteMap} component is the centerpiece of the tracking experience. It uses \textbf{Leaflet} to render a dynamic map and overlays train markers based on latitude and longitude coordinates.
+
+\begin{lstlisting}[language=JavaScript, caption=RouteMap.jsx Snippet]
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
+
+const RouteMap = ({ trains }) => {
+  return (
+    <MapContainer center={[20.5937, 78.9629]} zoom={5} className="map-container">
+      <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+      {trains.map(train => (
+        <Marker key={train.id} position={[train.lat, train.lng]}>
+          <Popup>{train.name}</Popup>
+        </Marker>
+      ))}
+    </MapContainer>
+  );
+};
+\end{lstlisting}
+
+\section{Backend Logic (Express \& API)}
+The backend acts as a proxy for the external Railway API, adding a layer of security and data transformation.
+
+\subsection{Proxying API Requests}
+To avoid CORS issues and protect API keys, all external requests are handled by the Express server.
+\begin{lstlisting}[language=JavaScript, caption=train.js Route Handler]
+router.get('/status/:trainNumber', async (req, res) => {
+    const { trainNumber } = req.params;
+    const apiKey = process.env.TRAIN_API_KEY;
+    const baseUrl = process.env.TRAIN_API_BASE_URL;
+    
+    try {
+        const url = `${baseUrl}/livetrainstatus/apikey/${apiKey}/trainnumber/${trainNumber}/date/today/`;
+        const response = await axios.get(url);
+        res.json(response.data);
+    } catch (err) {
+        res.status(500).json({ error: 'API Fetch Failed' });
+    }
+});
+\end{lstlisting}
+
+\section{User Interface Showcase}
+The following figures demonstrate the final implementation of the \textbf{TrainNow} portal:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Homee.png}
+    \caption{Premium Landing Page with Hero Section}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Screenshot 2026-03-06 120606.png}
+    \caption{Interactive Tracking Interface}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{Screenshot 2026-03-06 120844.png}
+    \caption{Detailed Live Telemetry View}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{admin_dashboard.png}
+    \caption{Secure Admin Entry Portal}
+\end{figure}

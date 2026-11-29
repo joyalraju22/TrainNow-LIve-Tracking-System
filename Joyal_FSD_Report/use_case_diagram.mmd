@@ -1,0 +1,18 @@
+flowchart LR
+    User([User])
+    Admin([Admin])
+    
+    TrackTrain(Track Live Train)
+    ViewRoute(View Route Map)
+    CheckStation(Check Station Board)
+    Login(Login / Register)
+    ManageSys(Manage System Data)
+    
+    User --> TrackTrain
+    User --> ViewRoute
+    User --> CheckStation
+    User --> Login
+    
+    Admin --> Login
+    Admin --> ManageSys
+    ManageSys -.->|Updates System| TrackTrain

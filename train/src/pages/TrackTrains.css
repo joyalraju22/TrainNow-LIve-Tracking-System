@@ -1,0 +1,464 @@
+/* TrackTrains.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap');
+
+.track-trains-page {
+    animation: fadeIn 0.8s ease-out;
+    font-family: 'Outfit', sans-serif;
+}
+
+.page-title {
+    animation: slideDownFade 0.8s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+}
+
+.page-subtitle {
+    animation: slideDownFade 0.8s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+    animation-delay: 0.15s;
+}
+
+.train-card {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: slideUpFade 0.8s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+}
+
+.train-card:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8), 0 0 20px rgba(212, 175, 55, 0.15);
+    border-color: rgba(212, 175, 55, 0.6) !important;
+}
+
+/* Base transition for interactive elements */
+.gold-btn,
+.outline-btn,
+.favorite-btn,
+.top-row-anim,
+.time-anim,
+.status-anim,
+.btn-anim {
+    transition: all 0.3s ease;
+}
+
+.gold-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.gold-btn:hover {
+    background: linear-gradient(135deg, #eadd7a 0%, #d4af37 100%) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+.outline-btn:hover {
+    background: rgba(212, 175, 55, 0.1) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    color: #eadd7a !important;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.2);
+}
+
+.live-dot-pulse {
+    animation: pulse 1.5s infinite;
+}
+
+/* Stagger animations for card interiors */
+.top-row-anim {
+    animation: fadeInRight 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+}
+
+.time-anim {
+    animation: fadeInRight 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+    animation-delay: 0.1s;
+}
+
+.status-anim {
+    animation: fadeInRight 0.6s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+    animation-delay: 0.2s;
+}
+
+.btn-anim {
+    animation: fadeInUp 0.5s cubic-bezier(0.165, 0.84, 0.44, 1) backwards;
+    animation-delay: 0.3s;
+}
+
+/* Keyframes */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideDownFade {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(46, 204, 113, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(46, 204, 113, 0);
+    }
+}
+
+/* New Animations */
+.shimmer-effect {
+    position: relative;
+    overflow: hidden;
+}
+
+.shimmer-effect::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -100%;
+    width: 300%;
+    height: 200%;
+    background: linear-gradient(45deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0) 35%,
+            rgba(255, 255, 255, 0.05) 42%,
+            rgba(212, 175, 55, 0.15) 50%,
+            rgba(255, 255, 255, 0.05) 58%,
+            rgba(255, 255, 255, 0) 65%,
+            rgba(255, 255, 255, 0) 100%);
+    animation: shimmer 8s infinite linear;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-50%) translateY(-50%) rotate(0deg);
+    }
+
+    100% {
+        transform: translateX(50%) translateY(50%) rotate(0deg);
+    }
+}
+
+
+
+
+/* Micro-animations for card internals */
+.train-path-container {
+    position: relative;
+    width: 60px;
+    height: 2px;
+    background: rgba(212, 175, 55, 0.1);
+    margin: 0 10px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.train-path-line {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    animation: train-move 3s infinite linear;
+}
+
+@keyframes train-move {
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+.radar-pulse {
+    position: relative;
+}
+
+.radar-pulse::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    background: inherit;
+    border-radius: 50%;
+    animation: radar-expand 2s infinite;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+@keyframes radar-expand {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(2.5);
+        opacity: 0;
+    }
+}
+
+.warning-glow-pulse {
+    animation: warning-breathing 2.5s infinite ease-in-out;
+}
+
+@keyframes warning-breathing {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.9;
+        filter: drop-shadow(0 0 2px rgba(255, 107, 107, 0.2));
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+        filter: drop-shadow(0 0 8px rgba(255, 107, 107, 0.5));
+    }
+}
+
+.platform-badge {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.train-card:hover .platform-badge {
+    color: #ffd700 !important;
+    transform: translateX(8px);
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.pulse-button {
+    animation: pulse-gold 2s infinite;
+}
+
+@keyframes pulse-gold {
+    0% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7);
+    }
+
+    70% {
+        box-shadow: 0 0 0 15px rgba(212, 175, 55, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+    }
+}
+
+/* Coach Scroll Customization */
+.coach-scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+.coach-scroll-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Live Transit Itinerary Styles */
+.itinerary-container {
+    position: relative;
+    padding-left: 40px;
+    margin-top: 40px;
+}
+
+.itinerary-line {
+    position: absolute;
+    left: 17px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: linear-gradient(to bottom,
+            rgba(212, 175, 55, 0.4) 0%,
+            rgba(212, 175, 55, 0.15) 50%,
+            rgba(212, 175, 55, 0.4) 100%);
+    z-index: 1;
+}
+
+.itinerary-stop {
+    position: relative;
+    padding-bottom: 50px;
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    animation: slideUpFade 0.6s ease-out backwards;
+}
+
+.itinerary-dot {
+    position: absolute;
+    left: -32px;
+    top: 8px;
+    width: 14px;
+    height: 14px;
+    background: #111;
+    border: 2px solid rgba(212, 175, 55, 0.6);
+    border-radius: 50%;
+    z-index: 2;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.itinerary-stop.active .itinerary-dot {
+    background: #d4af37;
+    border-color: #fff;
+    box-shadow: 0 0 20px #d4af37, 0 0 40px rgba(212, 175, 55, 0.3);
+    transform: scale(1.3);
+}
+
+.itinerary-stop.passed .itinerary-dot {
+    background: #2ecc71;
+    border-color: #2ecc71;
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.4);
+}
+
+.itinerary-content {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 15px 25px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    transition: all 0.3s ease;
+}
+
+.itinerary-stop.active .itinerary-content {
+    background: rgba(212, 175, 55, 0.05);
+    border-color: rgba(212, 175, 55, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transform: translateX(10px);
+}
+
+.itinerary-station-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.itinerary-station-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: white;
+    font-weight: 600;
+}
+
+.itinerary-stop.active .itinerary-station-name {
+    color: #d4af37;
+}
+
+.itinerary-status-label {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #888;
+}
+
+.itinerary-stop.active .itinerary-status-label {
+    color: #2ecc71;
+}
+
+.itinerary-timing-meta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.itinerary-time-block {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.itinerary-time-label {
+    font-size: 0.6rem;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.itinerary-actual-time {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.itinerary-actual-time.delayed {
+    color: #2ecc71;
+}
+
+.itinerary-scheduled-time {
+    font-size: 0.8rem;
+    color: #555;
+    text-decoration: line-through;
+    margin-right: 8px;
+}
+
+.itinerary-platform-info {
+    color: #d4af37;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}

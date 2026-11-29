@@ -1,0 +1,89 @@
+\chapter{TESTING}
+
+Testing is a persistent phase in \textbf{TrainNow}'s development life cycle. It ensures that the application is reliable, secure, and performs optimally under varying network conditions. The following test suites were executed:
+
+\section{Unit Testing}
+Unit tests were conducted on individual functions and components to verify their internal logic.
+
+\begin{longtable}{|p{1.5cm}|p{2.5cm}|p{4cm}|p{4cm}|c|}
+    \hline
+    \textbf{ID} & \textbf{Component} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Status} \\
+    \hline
+    \endfirsthead
+    \hline
+    \textbf{ID} & \textbf{Component} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Status} \\
+    \hline
+    \endhead
+    UT01 & Auth Controller & Validate password hashing with Bcrypt & Password is stored as a hash, not plaintext & Pass \\
+    \hline
+    UT02 & JWT Utility & Verify token generation & Valid signed token returned on login & Pass \\
+    \hline
+    UT03 & Date Helper & Format date for Railway API (YYYYMMDD) & Correct string formatted for today's date & Pass \\
+    \hline
+    UT04 & Train Search & Validate 5-digit train number regex & 5 digits accepted, others rejected & Pass \\
+    \hline
+    UT05 & Navbar & Check navigation link rendering & All links point to correct routes & Pass \\
+    \caption{Unit Test Cases for TrainNow}
+\end{longtable}
+
+\section{Integration Testing}
+Focuses on the communication between the React frontend, Express backend, and MongoDB.
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{|c|p{3cm}|p{3cm}|p{3cm}|c|}
+        \hline
+        \textbf{ID} & \textbf{Component} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Status} \\
+        \hline
+        IT01 & Login $\rightarrow$ DB & Verify user can log in with valid DB credentials & JWT returned and stored in LocalStorage & Pass \\
+        \hline
+        IT02 & Frontend $\rightarrow$ API & Fetch live status through the backend proxy & Live telemetry JSON returned to frontend & Pass \\
+        \hline
+        IT03 & Map $\rightarrow$ State & Verify coordinate updates refresh marker positions & Marker moves on map when state updates & Pass \\
+        \hline
+        IT04 & Station $\rightarrow$ API & Retrieve Station Board for station code & List of incoming trains displayed correctly & Pass \\
+        \hline
+    \end{tabular}
+    \caption{Integration Test Cases for TrainNow}
+\end{table}
+
+\section{System Testing}
+Validates the end-to-end user journeys within the application.
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{|c|c|p{4cm}|p{3cm}|c|}
+        \hline
+        \textbf{ID} & \textbf{Module} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Status} \\
+        \hline
+        ST01 & Full Tracking & Search $\rightarrow$ Result $\rightarrow$ Map View journey & Successful tracking of an active train & Pass \\
+        \hline
+        ST02 & Auth Guard & Attempt to access Admin without login & Redirected to login page & Pass \\
+        \hline
+        ST03 & Responsive UI & Test on Mobile and Desktop viewports & Layout adjusts without overlapping & Pass \\
+        \hline
+    \end{tabular}
+    \caption{System Test Cases for TrainNow}
+\end{table}
+
+\section{Performance Testing}
+Ensures the system handles API latency and large datasets efficiently.
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{|c|c|p{4cm}|p{3cm}|c|}
+        \hline
+        \textbf{ID} & \textbf{Metric} & \textbf{Test Description} & \textbf{Expected Result} & \textbf{Status} \\
+        \hline
+        PT01 & Page Load & Initial load time on standard 4G network & Under 2.5 seconds & Pass \\
+        \hline
+        PT02 & Map Render & Frame rate during map panning/zooming & Stable and smooth at 60 FPS & Pass \\
+        \hline
+        PT03 & API Latency & Response time from Backend Proxy & Under 800ms (excluding external API delay) & Pass \\
+        \hline
+    \end{tabular}
+    \caption{Performance Test Cases for TrainNow}
+\end{table}

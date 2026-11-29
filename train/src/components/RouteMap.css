@@ -1,0 +1,371 @@
+/* RouteMap.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap');
+
+.route-page {
+    animation: fadeIn 0.8s ease-out;
+    font-family: 'Outfit', sans-serif;
+    padding: 120px 8% 80px;
+    min-height: 100vh;
+    background: transparent;
+    color: white;
+}
+
+.route-header-panel {
+    margin-bottom: 50px;
+}
+
+.route-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    color: #d4af37;
+    margin-bottom: 5px;
+    text-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1;
+}
+
+.route-subtitle {
+    color: #94a3b8;
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.train-header-card {
+    background: rgba(5, 5, 8, 0.95);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 24px;
+    padding: 35px 45px;
+    margin-bottom: 40px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+.premium-label {
+    font-size: 0.75rem;
+    color: #888;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.train-name-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: #fff;
+    margin: 0;
+    line-height: 1;
+}
+
+.train-number-subtitle {
+    color: #666;
+    margin: 10px 0 0 0;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+/* COLLAPSIBLE MAP */
+.map-wrapper {
+    width: 100%;
+    margin-bottom: 50px;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
+    position: relative;
+}
+
+.map-wrapper.collapsed {
+    height: 0;
+    opacity: 0;
+    transform: translateY(-20px) scale(0.98);
+    margin-bottom: 0;
+    pointer-events: none;
+}
+
+.map-wrapper.expanded {
+    height: 600px;
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    margin-bottom: 50px;
+}
+
+/* Custom icon cleanup */
+.custom-train-icon,
+.custom-station-icon {
+    background: transparent !important;
+    border: none !important;
+}
+
+/* FLOATING TELEMETRY HUD */
+.satellite-hud {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    z-index: 1000;
+    background: rgba(5, 5, 10, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 16px;
+    padding: 16px 20px;
+    min-width: 260px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.7);
+    pointer-events: none;
+}
+
+.hud-title {
+    font-size: 0.6rem;
+    color: #d4af37;
+    letter-spacing: 3px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.hud-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.hud-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.hud-label {
+    font-size: 0.55rem;
+    color: rgba(255, 255, 255, 0.35);
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.hud-value {
+    font-size: 0.85rem;
+    color: #fff;
+    font-weight: 600;
+    font-family: 'Outfit', monospace;
+}
+
+.hud-value small {
+    font-size: 0.55rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-left: 2px;
+    font-weight: 400;
+}
+
+/* Train pulse ring animation */
+@keyframes trainPulseRing {
+    0% {
+        transform: scale(0.5);
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+/* Train dummy movement animation */
+@keyframes dummyTrainMove {
+    0% {
+        top: 13px;
+    }
+
+    100% {
+        top: calc(100% + 13px);
+    }
+}
+
+/* PREMIUM TIMELINE */
+.journey-timeline-section {
+    margin-top: 60px;
+}
+
+.section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    color: #d4af37;
+    margin-bottom: 40px;
+}
+
+.route-timeline-container {
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline-node {
+    display: flex;
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.timeline-node:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-connector {
+    position: absolute;
+    left: 9px;
+    top: 25px;
+    bottom: -25px;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.timeline-node:last-child .timeline-connector {
+    display: none;
+}
+
+.timeline-node.passed .timeline-connector {
+    background: linear-gradient(to bottom, #d4af37, rgba(212, 175, 55, 0.1));
+}
+
+.timeline-point {
+    width: 20px;
+    height: 20px;
+    background: #111;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    margin-right: 40px;
+    transition: all 0.4s ease;
+}
+
+.timeline-node.passed .timeline-point {
+    background: #d4af37;
+    border-color: #000;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+}
+
+.timeline-node.current .timeline-point {
+    background: #2ecc71;
+    border-color: #000;
+    box-shadow: 0 0 25px #2ecc71;
+}
+
+.timeline-content {
+    flex: 1;
+    background: rgba(212, 175, 55, 0.03);
+    border: 1px solid rgba(212, 175, 55, 0.08);
+    border-radius: 20px;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.timeline-node:hover .timeline-content {
+    background: rgba(212, 175, 55, 0.06);
+    border-color: rgba(212, 175, 55, 0.2);
+    transform: translateX(10px);
+}
+
+.station-brief {
+    display: flex;
+    flex-direction: column;
+}
+
+.station-code {
+    font-size: 0.8rem;
+    color: #d4af37;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 4px;
+}
+
+.station-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem;
+    color: #fff;
+    margin: 0;
+}
+
+.schedule-info {
+    display: flex;
+    gap: 40px;
+}
+
+.schedule-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.schedule-item .label {
+    font-size: 0.7rem;
+    color: #666;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.schedule-item .value {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.active-marker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #2ecc71;
+    background: rgba(46, 204, 113, 0.1);
+    padding: 8px 15px;
+    border-radius: 100px;
+    border: 1px solid rgba(46, 204, 113, 0.2);
+}
+
+.active-icon {
+    font-size: 1.2rem;
+    animation: trainVibe 1s ease-in-out infinite alternate;
+}
+
+.active-text {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.route-actions {
+    margin-top: 60px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* Animations */
+@keyframes trainVibe {
+    from {
+        transform: translateX(-5px);
+    }
+
+    to {
+        transform: translateX(5px);
+    }
+}
+
+@keyframes bioluminescentPulse {
+    0% {
+        box-shadow: 0 0 10px rgba(46, 204, 113, 0.2);
+    }
+
+    100% {
+        box-shadow: 0 0 25px rgba(46, 204, 113, 0.6);
+    }
+}
+
+.bioluminescent-dot {
+    animation: bioluminescentPulse 1.5s infinite alternate;
+}

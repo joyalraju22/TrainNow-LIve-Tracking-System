@@ -1,0 +1,1171 @@
+[
+  {
+    "name": "Kannur",
+    "code": "CAN",
+    "city": "Kannur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thalassery",
+    "code": "TLY",
+    "city": "Thalassery",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Vadakara",
+    "code": "BDJ",
+    "city": "Vadakara",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kozhikode",
+    "code": "CLT",
+    "city": "Kozhikode",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Tirur",
+    "code": "TIR",
+    "city": "Tirur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Shoranur Jn",
+    "code": "SRR",
+    "city": "Shoranur Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thrissur",
+    "code": "TCR",
+    "city": "Thrissur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Aluva",
+    "code": "AWY",
+    "city": "Aluva",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ernakulam Jn",
+    "code": "ERS",
+    "city": "Ernakulam Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kottayam",
+    "code": "KTYM",
+    "city": "Kottayam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Chengannur",
+    "code": "CNGR",
+    "city": "Chengannur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kayamkulam Jn",
+    "code": "KYJ",
+    "city": "Kayamkulam Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kollam Jn",
+    "code": "QLN",
+    "city": "Kollam Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Varkala Sivagiri",
+    "code": "VAK",
+    "city": "Varkala Sivagiri",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thiruvananthapuram Central",
+    "code": "TVC",
+    "city": "Thiruvananthapuram Central",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "MGR Chennai Central",
+    "code": "MAS",
+    "city": "MGR Chennai Central",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Katpadi Jn",
+    "code": "KPD",
+    "city": "Katpadi Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Salem Jn",
+    "code": "SA",
+    "city": "Salem Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Erode Jn",
+    "code": "ED",
+    "city": "Erode Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Coimbatore Jn",
+    "code": "CBE",
+    "city": "Coimbatore Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Palakkad Jn",
+    "code": "PGT",
+    "city": "Palakkad Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ernakulam Town",
+    "code": "ERN",
+    "city": "Ernakulam Town",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thrippunithura",
+    "code": "TRTR",
+    "city": "Thrippunithura",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Changanassery",
+    "code": "CGY",
+    "city": "Changanassery",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Tiruvalla",
+    "code": "TRVL",
+    "city": "Tiruvalla",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mavelikara",
+    "code": "MVLK",
+    "city": "Mavelikara",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Tiruppur",
+    "code": "TUP",
+    "city": "Tiruppur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Jolarpettai Jn",
+    "code": "JTJ",
+    "city": "Jolarpettai Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Renigunta Jn",
+    "code": "RU",
+    "city": "Renigunta Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Gudur Jn",
+    "code": "GDR",
+    "city": "Gudur Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Nellore",
+    "code": "NLR",
+    "city": "Nellore",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ongole",
+    "code": "OGL",
+    "city": "Ongole",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Vijayawada Jn",
+    "code": "BZA",
+    "city": "Vijayawada Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Warangal",
+    "code": "WL",
+    "city": "Warangal",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ramagundam",
+    "code": "RDM",
+    "city": "Ramagundam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Sirpur Kaghaznagar",
+    "code": "SKZR",
+    "city": "Sirpur Kaghaznagar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Balharshah",
+    "code": "BPQ",
+    "city": "Balharshah",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Nagpur",
+    "code": "NGP",
+    "city": "Nagpur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Itarsi Jn",
+    "code": "ET",
+    "city": "Itarsi Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Bhopal Jn",
+    "code": "BPL",
+    "city": "Bhopal Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Virangana Lakshmibai Jhansi",
+    "code": "VGLJ",
+    "city": "Virangana Lakshmibai Jhansi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Gwalior",
+    "code": "GWL",
+    "city": "Gwalior",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Agra Cantt",
+    "code": "AGC",
+    "city": "Agra Cantt",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mathura Jn",
+    "code": "MTJ",
+    "city": "Mathura Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "New Delhi",
+    "code": "NDLS",
+    "city": "New Delhi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Chennai Egmore",
+    "code": "MS",
+    "city": "Chennai Egmore",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Guruvayur",
+    "code": "GUV",
+    "city": "Guruvayur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Wadakancheri",
+    "code": "WKI",
+    "city": "Wadakancheri",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Irinjalakuda",
+    "code": "IJK",
+    "city": "Irinjalakuda",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Chalakudy",
+    "code": "CKI",
+    "city": "Chalakudy",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Angamaly",
+    "code": "AFK",
+    "city": "Angamaly",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Piravom Road",
+    "code": "PVRD",
+    "city": "Piravom Road",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ettumanur",
+    "code": "ETM",
+    "city": "Ettumanur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Karunagappalli",
+    "code": "KPY",
+    "city": "Karunagappalli",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Sasthankotta",
+    "code": "STKT",
+    "city": "Sasthankotta",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mayyanad",
+    "code": "MYY",
+    "city": "Mayyanad",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Paravur",
+    "code": "PVU",
+    "city": "Paravur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kadakavur",
+    "code": "KVU",
+    "city": "Kadakavur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Chirayinkeezhu",
+    "code": "CRY",
+    "city": "Chirayinkeezhu",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Trivandrum Pettah",
+    "code": "TVP",
+    "city": "Trivandrum Pettah",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ottappalam",
+    "code": "OTP",
+    "city": "Ottappalam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Palakkad Town",
+    "code": "PGTN",
+    "city": "Palakkad Town",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Pollachi Jn",
+    "code": "POY",
+    "city": "Pollachi Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Udumalappettai",
+    "code": "UDT",
+    "city": "Udumalappettai",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Palani",
+    "code": "PLNI",
+    "city": "Palani",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Dindigul Jn",
+    "code": "DG",
+    "city": "Dindigul Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Madurai Jn",
+    "code": "MDU",
+    "city": "Madurai Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Alappuzha",
+    "code": "ALLP",
+    "city": "Alappuzha",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kuttippuram",
+    "code": "KTU",
+    "city": "Kuttippuram",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Parappanangadi",
+    "code": "PGI",
+    "city": "Parappanangadi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Payyanur",
+    "code": "PAY",
+    "city": "Payyanur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Charvattur",
+    "code": "CHV",
+    "city": "Charvattur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kanhangad",
+    "code": "KZE",
+    "city": "Kanhangad",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kasaragod",
+    "code": "KGQ",
+    "city": "Kasaragod",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mangaluru Jn",
+    "code": "MAJN",
+    "city": "Mangaluru Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Surathkal",
+    "code": "SL",
+    "city": "Surathkal",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Udupi",
+    "code": "UD",
+    "city": "Udupi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kundapura",
+    "code": "KUDA",
+    "city": "Kundapura",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mookambika Road Byndoor",
+    "code": "BYNR",
+    "city": "Mookambika Road Byndoor",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Bhatkal",
+    "code": "BTJL",
+    "city": "Bhatkal",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Murdeshwar",
+    "code": "MRDW",
+    "city": "Murdeshwar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kumta",
+    "code": "KT",
+    "city": "Kumta",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Karwar",
+    "code": "KAWR",
+    "city": "Karwar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Cancona",
+    "code": "CNO",
+    "city": "Cancona",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Madgaon",
+    "code": "MAO",
+    "city": "Madgaon",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Karmali",
+    "code": "KRMI",
+    "city": "Karmali",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thivim",
+    "code": "THVM",
+    "city": "Thivim",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kudal",
+    "code": "KUDL",
+    "city": "Kudal",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kankavali",
+    "code": "KKW",
+    "city": "Kankavali",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Rajapur Road",
+    "code": "RAJP",
+    "city": "Rajapur Road",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ratnagiri",
+    "code": "RN",
+    "city": "Ratnagiri",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Sangameshwar",
+    "code": "SGR",
+    "city": "Sangameshwar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Chiplun",
+    "code": "CHI",
+    "city": "Chiplun",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Khed",
+    "code": "KHED",
+    "city": "Khed",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Roha",
+    "code": "ROHA",
+    "city": "Roha",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Panvel",
+    "code": "PNVL",
+    "city": "Panvel",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Thane",
+    "code": "TNA",
+    "city": "Thane",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Lokmanya Tilak Terminus",
+    "code": "LTT",
+    "city": "Lokmanya Tilak Terminus",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mangaluru Central",
+    "code": "MAQ",
+    "city": "Mangaluru Central",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kanniyakumari",
+    "code": "CAPE",
+    "city": "Kanniyakumari",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Pune Jn",
+    "code": "PUNE",
+    "city": "Pune Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ambalappuzha",
+    "code": "AMPA",
+    "city": "Ambalappuzha",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Harippad",
+    "code": "HAD",
+    "city": "Harippad",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kazhakuttam",
+    "code": "KZK",
+    "city": "Kazhakuttam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Murukkampuzha",
+    "code": "MQU",
+    "city": "Murukkampuzha",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Pattambi",
+    "code": "PTB",
+    "city": "Pattambi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Tanur",
+    "code": "TA",
+    "city": "Tanur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ferok",
+    "code": "FK",
+    "city": "Ferok",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Quilandi",
+    "code": "QLD",
+    "city": "Quilandi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Mahe",
+    "code": "MAHE",
+    "city": "Mahe",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Valapattanam",
+    "code": "VAPM",
+    "city": "Valapattanam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kannapuram",
+    "code": "KPQ",
+    "city": "Kannapuram",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Payangadi",
+    "code": "PAZ",
+    "city": "Payangadi",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Elimala",
+    "code": "ELM",
+    "city": "Elimala",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Trikarpur",
+    "code": "TKQ",
+    "city": "Trikarpur",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Nileshwar",
+    "code": "NLE",
+    "city": "Nileshwar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Bekal Fort",
+    "code": "BFR",
+    "city": "Bekal Fort",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kotikulam",
+    "code": "KQK",
+    "city": "Kotikulam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kumbla",
+    "code": "KMQ",
+    "city": "Kumbla",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Uppala",
+    "code": "UAA",
+    "city": "Uppala",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Manjeshwar",
+    "code": "MJS",
+    "city": "Manjeshwar",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Ullal",
+    "code": "ULL",
+    "city": "Ullal",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kotikulam",
+    "code": "KRT",
+    "city": "Kotikulam",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Payyoli",
+    "code": "PYOL",
+    "city": "Payyoli",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Vallikunnu",
+    "code": "VLI",
+    "city": "Vallikunnu",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Pudukad",
+    "code": "PUK",
+    "city": "Pudukad",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Nagercoil Jn",
+    "code": "NCJ",
+    "city": "Nagercoil Jn",
+    "lat": 20,
+    "lng": 78
+  },
+  {
+    "name": "Kallayi",
+    "code": "KUL",
+    "city": "Kallayi",
+    "lat": 11.237,
+    "lng": 75.787
+  },
+  {
+    "name": "Vaikom Road",
+    "code": "VARD",
+    "city": "Vaikom Road",
+    "lat": 9.778,
+    "lng": 76.474
+  },
+  {
+    "name": "Neyyattinkara",
+    "code": "NYY",
+    "city": "Neyyattinkara",
+    "lat": 8.398,
+    "lng": 77.085
+  },
+  {
+    "name": "Parassala",
+    "code": "PASA",
+    "city": "Parassala",
+    "lat": 8.343,
+    "lng": 77.152
+  },
+  {
+    "name": "Kuzhithurai",
+    "code": "KZT",
+    "city": "Kuzhithurai",
+    "lat": 8.301,
+    "lng": 77.218
+  },
+  {
+    "name": "Eraniel",
+    "code": "ERL",
+    "city": "Eraniel",
+    "lat": 8.202,
+    "lng": 77.315
+  },
+  {
+    "name": "Nagercoil Town",
+    "code": "NJT",
+    "city": "Nagercoil Town",
+    "lat": 8.199,
+    "lng": 77.420
+  },
+  {
+    "name": "Kadalundi",
+    "code": "KN",
+    "city": "Kadalundi",
+    "lat": 11.133,
+    "lng": 75.828
+  },
+  {
+    "name": "Ambalappuzha",
+    "code": "AMPA",
+    "city": "Ambalappuzha",
+    "lat": 9.378,
+    "lng": 76.357
+  },
+  {
+    "name": "Bhatkal",
+    "code": "BTJL",
+    "city": "Bhatkal",
+    "lat": 13.989,
+    "lng": 74.566
+  },
+  {
+    "name": "Byndoor Mookambika Road",
+    "code": "BYNR",
+    "city": "Byndoor",
+    "lat": 13.991,
+    "lng": 74.623
+  },
+  {
+    "name": "Chiplun",
+    "code": "CHI",
+    "city": "Chiplun",
+    "lat": 17.542,
+    "lng": 73.522
+  },
+  {
+    "name": "Charvattur",
+    "code": "CHV",
+    "city": "Charvattur",
+    "lat": 12.214,
+    "lng": 75.154
+  },
+  {
+    "name": "Cancona",
+    "code": "CNO",
+    "city": "Cancona",
+    "lat": 15.007,
+    "lng": 74.039
+  },
+  {
+    "name": "Haripad",
+    "code": "HAD",
+    "city": "Haripad",
+    "lat": 9.276,
+    "lng": 76.464
+  },
+  {
+    "name": "Karwar",
+    "code": "KAWR",
+    "city": "Karwar",
+    "lat": 14.820,
+    "lng": 74.182
+  },
+  {
+    "name": "Kasaragod",
+    "code": "KGQ",
+    "city": "Kasaragod",
+    "lat": 12.491,
+    "lng": 74.988
+  },
+  {
+    "name": "Khed",
+    "code": "KHED",
+    "city": "Khed",
+    "lat": 17.712,
+    "lng": 73.411
+  },
+  {
+    "name": "Kannapuram",
+    "code": "KPQ",
+    "city": "Kannapuram",
+    "lat": 11.983,
+    "lng": 75.312
+  },
+  {
+    "name": "Karunagappalli",
+    "code": "KPY",
+    "city": "Karunagappalli",
+    "lat": 9.067,
+    "lng": 76.544
+  },
+  {
+    "name": "Karmali",
+    "code": "KRMI",
+    "city": "Karmali",
+    "lat": 15.491,
+    "lng": 73.924
+  },
+  {
+    "name": "Kumta",
+    "code": "KT",
+    "city": "Kumta",
+    "lat": 14.437,
+    "lng": 74.421
+  },
+  {
+    "name": "Kundapura",
+    "code": "KUDA",
+    "city": "Kundapura",
+    "lat": 13.613,
+    "lng": 74.729
+  },
+  {
+    "name": "Kanhangad",
+    "code": "KZE",
+    "city": "Kanhangad",
+    "lat": 12.320,
+    "lng": 75.085
+  },
+  {
+    "name": "Mangaluru Jn",
+    "code": "MAJN",
+    "city": "Mangaluru",
+    "lat": 12.867,
+    "lng": 74.867
+  },
+  {
+    "name": "Madgaon Junction",
+    "code": "MAO",
+    "city": "Madgaon",
+    "lat": 15.268,
+    "lng": 73.971
+  },
+  {
+    "name": "Murdeshwar",
+    "code": "MRDW",
+    "city": "Murdeshwar",
+    "lat": 14.094,
+    "lng": 74.484
+  },
+  {
+    "name": "Nileshwar",
+    "code": "NLE",
+    "city": "Nileshwar",
+    "lat": 12.256,
+    "lng": 75.136
+  },
+  {
+    "name": "Panvel",
+    "code": "PNVL",
+    "city": "Panvel",
+    "lat": 18.989,
+    "lng": 73.120
+  },
+  {
+    "name": "Rajapur Road",
+    "code": "RAJP",
+    "city": "Rajapur",
+    "lat": 16.635,
+    "lng": 73.627
+  },
+  {
+    "name": "Ratnagiri",
+    "code": "RN",
+    "city": "Ratnagiri",
+    "lat": 17.003,
+    "lng": 73.358
+  },
+  {
+    "name": "Roha",
+    "code": "ROHA",
+    "city": "Roha",
+    "lat": 18.447,
+    "lng": 73.124
+  },
+  {
+    "name": "Sangameshwar",
+    "code": "SGR",
+    "city": "Sangameshwar",
+    "lat": 17.143,
+    "lng": 73.682
+  },
+  {
+    "name": "Surathkal",
+    "code": "SL",
+    "city": "Surathkal",
+    "lat": 12.990,
+    "lng": 74.805
+  },
+  {
+    "name": "Cherthala",
+    "code": "SRTL",
+    "city": "Cherthala",
+    "lat": 9.691,
+    "lng": 76.325
+  },
+  {
+    "name": "Thivim",
+    "code": "THVM",
+    "city": "Thivim",
+    "lat": 15.631,
+    "lng": 73.877
+  },
+  {
+    "name": "Thane",
+    "code": "TNA",
+    "city": "Thane",
+    "lat": 19.186,
+    "lng": 72.976
+  },
+  {
+    "name": "Thirunnavaya",
+    "code": "TUA",
+    "city": "Thirunnavaya",
+    "lat": 10.875,
+    "lng": 75.985
+  },
+  {
+    "name": "Turavoor",
+    "code": "TUVR",
+    "city": "Turavoor",
+    "lat": 9.775,
+    "lng": 76.310
+  },
+  {
+    "name": "Udupi",
+    "code": "UD",
+    "city": "Udupi",
+    "lat": 13.336,
+    "lng": 74.771
+  }
+]

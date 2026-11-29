@@ -1,0 +1,346 @@
+/* MyBookings.css — Matches RouteMap.css / TrackTrains.css design system */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Outfit:wght@300;400;500;600&display=swap');
+
+.my-bookings-page {
+    animation: fadeIn 0.8s ease-out;
+    font-family: 'Outfit', sans-serif;
+    padding: 120px 8% 80px;
+    min-height: 100vh;
+    background: transparent;
+    color: white;
+}
+
+/* LOADING */
+.bookings-loading {
+    text-align: center;
+    margin-top: 80px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.bookings-spinner {
+    width: 50px;
+    height: 50px;
+    border: 3px solid rgba(212, 175, 55, 0.12);
+    border-top-color: #d4af37;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* EMPTY STATE (matches NothingSelected from LiveStatus) */
+.empty-bookings {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 60px 40px;
+    text-align: center;
+    border-radius: 24px;
+    background: rgba(5, 5, 8, 0.98);
+    border: 1px solid rgba(212, 175, 55, 0.15);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    animation: slideUpFade 0.8s ease-out;
+}
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.empty-bookings-icon {
+    width: 80px;
+    height: 80px;
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    font-size: 2.5rem;
+    color: #d4af37;
+}
+
+.empty-bookings h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.empty-bookings p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    font-family: 'Outfit', sans-serif;
+}
+
+/* BOOKING LIST */
+.booking-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Each booking entry (matches train-card and premium-card patterns) */
+.booking-entry {
+    background: rgba(5, 5, 8, 0.96);
+    border: 1px solid rgba(212, 175, 55, 0.12);
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    overflow: hidden;
+    position: relative;
+    animation: slideUpFade 0.6s ease-out backwards;
+}
+
+.booking-entry:hover {
+    transform: translateY(-5px) scale(1.005);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8), 0 0 20px rgba(212, 175, 55, 0.1);
+    border-color: rgba(212, 175, 55, 0.25);
+}
+
+.booking-entry::before {
+    content: '';
+    position: absolute;
+    top: -60px;
+    right: -60px;
+    width: 150px;
+    height: 150px;
+    background: rgba(212, 175, 55, 0.03);
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+}
+
+.booking-entry.cancelled {
+    opacity: 0.55;
+}
+
+.booking-entry.cancelled:hover {
+    opacity: 0.7;
+}
+
+/* Entry Header */
+.booking-entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 28px 35px 0;
+}
+
+.booking-train-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.booking-train-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.booking-train-number {
+    font-size: 0.8rem;
+    color: #888;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.booking-status {
+    padding: 8px 20px;
+    border-radius: 100px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.booking-status.confirmed {
+    background: rgba(46, 204, 113, 0.08);
+    color: #2ecc71;
+    border: 1px solid rgba(46, 204, 113, 0.2);
+}
+
+.booking-status.cancelled {
+    background: rgba(255, 107, 107, 0.08);
+    color: #ff6b6b;
+    border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+.booking-status.waiting {
+    background: rgba(255, 169, 77, 0.08);
+    color: #ffa94d;
+    border: 1px solid rgba(255, 169, 77, 0.2);
+}
+
+/* Entry Body */
+.booking-entry-body {
+    padding: 20px 35px;
+}
+
+.booking-route {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.booking-station {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+.booking-route-arrow {
+    color: rgba(212, 175, 55, 0.3);
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+}
+
+/* Meta Grid (matches InfoCard grid from LiveStatus) */
+.booking-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+}
+
+.booking-meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px;
+    background: rgba(212, 175, 55, 0.03);
+    border-radius: 14px;
+    border: 1px solid rgba(212, 175, 55, 0.06);
+    transition: all 0.3s ease;
+}
+
+.booking-meta-item:hover {
+    border-color: rgba(212, 175, 55, 0.15);
+    transform: translateY(-2px);
+}
+
+.booking-meta-label {
+    font-size: 0.65rem;
+    color: #888;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.booking-meta-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Entry Footer */
+.booking-entry-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 35px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    margin-top: 10px;
+}
+
+.booking-passengers-summary {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 400;
+}
+
+.cancel-btn {
+    background: none;
+    border: 1px solid rgba(255, 107, 107, 0.2);
+    color: #ff6b6b;
+    padding: 10px 24px;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+    font-family: 'Outfit', sans-serif;
+    text-transform: uppercase;
+}
+
+.cancel-btn:hover {
+    background: rgba(255, 107, 107, 0.08);
+    border-color: rgba(255, 107, 107, 0.4);
+    transform: translateY(-2px);
+}
+
+/* CANCEL DIALOG OVERLAY (matches premium card dark style) */
+.cancel-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.cancel-dialog {
+    background: rgba(5, 5, 8, 0.98);
+    border: 1px solid rgba(255, 107, 107, 0.2);
+    border-radius: 24px;
+    padding: 40px;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
+    animation: slideUpFade 0.4s ease-out;
+}
+
+.cancel-dialog h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: #ff6b6b;
+    margin-bottom: 12px;
+}
+
+.cancel-dialog p {
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.cancel-dialog-actions {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}

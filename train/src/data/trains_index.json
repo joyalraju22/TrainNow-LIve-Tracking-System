@@ -1,0 +1,98 @@
+[
+  {
+    "number": "12081",
+    "name": "Kozhikode - Trivandrum Jan Shatabdi",
+    "from": "CLT",
+    "to": "TVC"
+  },
+  {
+    "number": "12623",
+    "name": "Chennai Tiruvananthapuram SF Mail",
+    "from": "MAS",
+    "to": "TVC"
+  },
+  {
+    "number": "12625",
+    "name": "Kerala Express",
+    "from": "TVC",
+    "to": "NDLS"
+  },
+  {
+    "number": "16127",
+    "name": "CHENNAI EGMORE - GURUVAYUR Exp",
+    "from": "MS",
+    "to": "GUV"
+  },
+  {
+    "number": "16301",
+    "name": "Venad Express",
+    "from": "SRR",
+    "to": "TVC"
+  },
+  {
+    "number": "16343",
+    "name": "Amrita Express",
+    "from": "TVC",
+    "to": "PGTN"
+  },
+  {
+    "number": "16348",
+    "name": "Trivandrum Express",
+    "from": "MAQ",
+    "to": "TVC"
+  },
+  {
+    "number": "16381",
+    "name": "Mumbai CST - Kanyakumari Express",
+    "from": "CSTM",
+    "to": "CAPE"
+  },
+  {
+    "number": "16346",
+    "name": "TRIVANDRUM - MUMBAI LTT Netravati Exp",
+    "from": "TVC",
+    "to": "LTT"
+  },
+  {
+    "number": "16603",
+    "name": "Maveli Express",
+    "from": "MAQ",
+    "to": "TVC"
+  },
+  {
+    "number": "16629",
+    "name": "Malabar Express",
+    "from": "TVC",
+    "to": "MAQ"
+  },
+  {
+    "number": "16649",
+    "name": "Parasuram Express",
+    "from": "MAQ",
+    "to": "TVC"
+  },
+  {
+    "number": "20631",
+    "name": "Vande Bharat (KGQ-TVC)",
+    "from": "KGQ",
+    "to": "TVC"
+  },
+  {
+    "number": "16345",
+    "name": "Netravati Express",
+    "from": "LTT",
+    "to": "TVC"
+  },
+  {
+    "number": "16307",
+    "name": "Alappuzha Executive Express",
+    "from": "ALLP",
+    "to": "CAN"
+  },
+  {
+    "number": "16308",
+    "name": "Alappuzha Executive Express",
+    "from": "CAN",
+    "to": "ALLP"
+  }
+]

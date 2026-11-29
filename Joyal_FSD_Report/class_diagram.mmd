@@ -1,0 +1,23 @@
+classDiagram
+    class User {
+        +String username
+        +String email
+        +String password
+        +Date createdAt
+        +Date updatedAt
+    }
+    class Server {
+        +init()
+        +listen()
+    }
+    class TrainService {
+        +getLiveStatus()
+        +getRouteMap()
+        +getAllStations()
+    }
+    class ReactApp {
+        +render()
+    }
+    Server --> User : manages
+    ReactApp --> TrainService : uses
+    TrainService --> Server : API calls

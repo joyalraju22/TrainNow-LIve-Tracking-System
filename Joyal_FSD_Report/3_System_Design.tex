@@ -1,0 +1,131 @@
+\chapter{SYSTEM DESIGN}
+
+\section{System Architecture}
+The system follows a modern \textbf{Client-Server Architecture} organized into three distinct layers to ensure separation of concerns and maintainability:
+
+\begin{enumerate}
+    \item \textbf{Presentation Layer (Frontend)}: Developed using \textbf{React.js}, this layer handles the user interface and state management. It communicates with the backend via RESTful API calls. Key components include the \texttt{Navbar} for navigation and the \texttt{RouteMap} for visual tracking.
+    \item \textbf{Business Logic Layer (Backend)}: Built with \textbf{Express.js} running on \textbf{Node.js}. This layer acts as a gateway, processing user requests, validating credentials, and orchestrating data retrieval from both the local MongoDB instance and external Railway APIs.
+    \item \textbf{Data Access Layer (Database)}: Utilizes \textbf{MongoDB} for flexible, document-oriented storage. It persists user profiles and application metadata, while external APIs provide live, transient telemetry data.
+\end{enumerate}
+
+\subsection{Project Folder Structure}
+The codebase is separated into a React frontend (\texttt{train/}) and a Node.js/Express backend (\texttt{Mongo/}):
+
+\begin{lstlisting}[language=bash, caption=Project Directory Structure]
+Joyal_FSD_Project/
+|-- Mongo/                  # Express/Node.js Backend
+|   |-- models/             # Mongoose Schemas (User.js)
+|   |-- routes/             # API Endpoints
+|   |-- utils/              # Helper functions & JSON data
+|   |-- server.js           # Main Entry Point
+|   |-- package.json
+|   `-- .env
+|-- train/                  # React Frontend
+|   |-- public/             # Static Assets
+|   `-- src/
+|       |-- components/     # React Components (RouteMap, AdminDashboard, etc.)
+|       |-- services/       # API Service layer (trainService.js)
+|       |-- App.js          # Root Component
+|       `-- index.css       # Global Styles
+`-- Joyal_FSD_Report/       # LaTeX Documentation
+    `-- *.tex               # Report Chapters
+\end{lstlisting}
+
+\section{Use Case Model}
+The following actors interact with the system:
+\begin{itemize}
+    \item \textbf{Passenger (Primary Actor)}: Searches for trains, views live status, tracks trains on the map, and checks station boards.
+    \item \textbf{Administrator}: Manages train data, monitors system health, and handles user feedback.
+    \item \textbf{External Railway API}: Provides real-time data for train movements and schedules.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{use_case_diagram.png}
+    \caption{Use Case Diagram -- Actors and System Interactions}
+    \label{fig:use_case}
+\end{figure}
+
+\section{Database Design}
+The application uses \textbf{Mongoose ODM} to define strict schemas for the MongoDB database named \textbf{train\_db}. The primary collections are:
+
+\begin{table}[H]
+    \centering
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular}{|c|p{4cm}|p{6cm}|}
+        \hline
+        \textbf{Sl No} & \textbf{Collection Name} & \textbf{Description} \\
+        \hline
+        1 & users & Stores secure user credentials and profile information. \\
+        \hline
+        2 & trains & Contains schedules, train numbers, and route information. \\
+        \hline
+        3 & stations & Stores station codes and names for route resolution. \\
+        \hline
+    \end{tabular}
+    \caption{Database Collections}
+    \label{tab:db_collections}
+\end{table}
+
+\subsection{Entity Relationship (ER) Diagram}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{er_diagram.png}
+    \caption{ER Diagram -- MongoDB Collections and Relationships}
+    \label{fig:er_diagram}
+\end{figure}
+
+\subsection{Class Diagram}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{class_diagram.png}
+    \caption{Class Diagram -- System Component Relationships}
+    \label{fig:class_diagram}
+\end{figure}
+
+\subsection{User Schema}
+The \texttt{User} model stores credentials and profile information securely.
+\begin{lstlisting}[language=JavaScript, caption=User.js Schema]
+const UserSchema = new mongoose.Schema(
+  {
+    username: { type: String, required: true, unique: true, trim: true },
+    email:    { type: String, required: true, unique: true, trim: true },
+    password: { type: String, required: true },
+  },
+  { timestamps: true }
+);
+\end{lstlisting}
+
+\subsection{External Data Structure}
+While not stored locally, the data from the Railway API is mapped to the following JSON structure within the application:
+\begin{lstlisting}[language=JSON, caption=Sample Train Status Data]
+{
+  "train_number": "12625",
+  "name": "KERALA EXPRESS",
+  "current_station": "ERS",
+  "delay": "15 mins",
+  "coordinates": [9.9816, 76.2999]
+}
+\end{lstlisting}
+
+\section{Sequence Diagram (Login Flow)}
+The following sequence diagram illustrates the complete login flow from user input to session establishment:
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\textwidth]{sequence_diagram.png}
+    \caption{Sequence Diagram -- User Login Flow}
+    \label{fig:sequence}
+\end{figure}
+
+When a user attempts to log in:
+\begin{enumerate}
+    \item The user provides credentials on the frontend.
+    \item The request is sent to \texttt{/api/auth/login}.
+    \item The backend fetches the user by email from MongoDB.
+    \item \textbf{Bcrypt} compares the provided password with the hashed version.
+    \item If valid, a \textbf{JWT} is generated and returned to the client for local storage.
+\end{enumerate}

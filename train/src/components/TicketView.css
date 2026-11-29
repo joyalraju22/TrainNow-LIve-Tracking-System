@@ -1,0 +1,366 @@
+.ticket-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 20px;
+}
+
+.ticket-modal {
+    background: #0a0c10;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 24px;
+    width: 100%;
+    max-width: 420px;
+    position: relative;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+    overflow: hidden;
+}
+
+.animate-in {
+    animation: ticketSlideUp 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+@keyframes ticketSlideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-ticket {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+.close-ticket:hover {
+    opacity: 1;
+}
+
+.ticket-container {
+    background: #11141a;
+    padding: 30px;
+    color: #fff;
+}
+
+.ticket-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-bottom: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #d4af37;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.brand-icon {
+    font-size: 1.5rem;
+}
+
+.pnr-badge {
+    text-align: right;
+}
+
+.pnr-badge .label {
+    display: block;
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 1.5px;
+}
+
+.pnr-badge .value {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.ticket-main h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    margin: 0;
+    color: #eadd7a;
+}
+
+.train-meta {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 5px 0 25px 0;
+}
+
+.journey-path {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.station {
+    display: flex;
+    flex-direction: column;
+}
+
+.station .city {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.station .type {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.path-line {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    margin: 0 15px;
+    position: relative;
+}
+
+.path-line .dot {
+    width: 6px;
+    height: 6px;
+    background: #d4af37;
+    border-radius: 50%;
+}
+
+.path-line .line {
+    flex: 1;
+    height: 1px;
+    background: rgba(212, 175, 55, 0.3);
+}
+
+.moving-icon {
+    color: #d4af37;
+    font-size: 1.2rem;
+    margin: 0 5px;
+}
+
+.journey-details {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.detail-item .label {
+    display: block;
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 5px;
+    letter-spacing: 1.5px;
+}
+
+.detail-item .value {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.status-confirmed {
+    color: #4caf50;
+}
+
+.status-waiting {
+    color: #ff9800;
+}
+
+.ticket-qr-section {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+.qr-wrapper {
+    background: #fff;
+}
+
+.qr-details {
+    flex: 1;
+}
+
+.scan-text {
+    font-weight: 800;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.passenger-summary {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.verified-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    color: #2e7d32;
+    font-weight: 700;
+    font-size: 0.85rem;
+    background: #e8f5e9;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.ticket-passengers {
+    border-top: 1px dashed rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.passenger-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.p-name {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.p-seat {
+    font-weight: 700;
+    color: #eadd7a;
+}
+
+.ticket-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.security-string {
+    font-family: monospace;
+    font-size: 0.6rem;
+    color: rgba(255, 255, 255, 0.2);
+    word-break: break-all;
+    margin-bottom: 15px;
+}
+
+.legal {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.3);
+    margin: 0;
+}
+
+.ticket-actions {
+    display: flex;
+    padding: 20px 30px;
+    gap: 12px;
+    background: #0a0c10;
+}
+
+.btn-action {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+
+.p-primary {
+    background: #d4af37;
+    color: #000;
+}
+
+.p-primary:hover {
+    background: #f5d27a;
+}
+
+.p-secondary {
+    background: rgba(255, 255, 255, 0.05);
+    color: #fff;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.p-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Print Overrides */
+@media print {
+    .ticket-overlay {
+        background: none;
+        position: static;
+        padding: 0;
+    }
+
+    .ticket-modal {
+        box-shadow: none;
+        border: none;
+        max-width: none;
+        background: #fff;
+        color: #000;
+    }
+
+    .ticket-actions,
+    .close-ticket {
+        display: none;
+    }
+
+    .ticket-container {
+        background: #fff;
+        color: #000;
+        padding: 0;
+    }
+
+    .ticket-main h2,
+    .brand,
+    .p-seat {
+        color: #000 !important;
+    }
+
+    .p-name,
+    .train-meta,
+    .label,
+    .type {
+        color: #333 !important;
+    }
+}

@@ -1,0 +1,54 @@
+\chapter{SYSTEM ANALYSIS}
+
+\section{Module Description}
+The \textbf{TrainNow} application is architected into several functional modules, each meticulously designed to handle specific aspects of the railway tracking experience:
+
+\begin{itemize}
+    \item \textbf{Authentication \& User Module}: This module manages secure user entry and profile management. It utilizes \textbf{JWT (JSON Web Tokens)} for stateless authentication and \textbf{Bcrypt} for hashing sensitive password data. Users can register, log in, and maintain their session across the application.
+    \item \textbf{Live Tracking Module}: The core functionality of the application, this module fetches real-time telemetry data from external APIs. It processes coordinates, speeds, and delay information, presenting it on an interactive map using the \textbf{Leaflet} library.
+    \item \textbf{Search \& Discovery Module}: Enables users to search for trains between stations or by specific train numbers. It handles complex queries to return schedules, departure times, and arrival platform information.
+    \item \textbf{Station Board Module}: Provides a digital representation of a physical station board. Users can input a station code to see all incoming and outgoing trains, along with their current status (On-Time, Delayed, or Rescheduled).
+    \item \textbf{Admin Dashboard Module}: Restricted to authorized personnel, this module offers a birds-eye view of the system's data. It allows for the management of train routes, monitoring of API health, and manual overriding of schedule data when necessary.
+    \item \textbf{UI Integration Module}: Responsible for the "Aesthetic Luxury Dark Theme" of the application. It ensures consistent styling using CSS variables and React components, providing responsive layouts for mobile, tablet, and desktop views.
+\end{itemize}
+
+\section{Business Rules}
+The system operates under a strict set of business rules to ensure data integrity and user safety:
+\begin{itemize}
+    \item \textbf{Data Freshness}: API requests for live status must be cached for no more than 60 seconds to ensure the user receives current telemetry.
+    \item \textbf{Authentication Perimeter}: Core tracking features are accessible to guests, but "Save Train" and "Admin Access" require successful JWT validation.
+    \item \textbf{Input Validation}: All train numbers must be exactly 5 digits. Station codes must be between 3 and 5 characters.
+    \item \textbf{Rate Limiting}: To maintain API cost-effectiveness, the system implements client-side debouncing and server-side rate limiting on expensive tracking calls.
+\end{itemize}
+
+\section{Feasibility Analysis}
+
+\subsection{Technical Feasibility}
+The project leverages the industry-standard \textbf{MERN Stack}, which is highly compatible with modern cloud environments. The frontend (\textbf{React}) provides a virtual DOM for efficient UI updates, while the backend (\textbf{Node/Express}) handles asynchronous API calls without blocking the main thread. \textbf{MongoDB Atlas} provides a scalable, distributed database solution. The technical team possesses expertise in JavaScript and RESTful integration, making the implementation well within reach.
+
+\subsection{Economical Feasibility}
+The system is designed for high impact at minimal cost:
+\begin{itemize}
+    \item \textbf{Open Source Stack}: All core technologies (React, Node, Mongo) are open-source.
+    \item \textbf{API Efficiency}: By using a smart caching layer, the system minimizes premium Railway API costs.
+    \item \textbf{Cloud Tiering}: The application can be hosted on a free/low-cost tier of platforms like Vercel and MongoDB Atlas during its initial phase.
+\end{itemize}
+
+\subsection{Operational Feasibility}
+The user interface is designed with a "Zero Learning Curve" philosophy. By mimicking familiar travel app patterns, \textbf{TrainNow} ensures that users can find information within two clicks. Operationally, the system is low-maintenance due to its automated integration with external data sources.
+
+\section{System Environment}
+\subsection{Software Environment}
+\begin{itemize}
+    \item \textbf{Frontend}: React 19, Leaflet.js, React-Icons
+    \item \textbf{Backend}: Node.js, Express.js
+    \item \textbf{Database}: MongoDB, Mongoose ODM
+    \item \textbf{Tools}: VS Code, Git, Postman
+\end{itemize}
+
+\subsection{Hardware Environment}
+\begin{itemize}
+    \item \textbf{Processor}: Intel i5 12th Gen or equivalent
+    \item \textbf{Memory}: 8GB RAM minimum
+    \item \textbf{Storage}: 100MB for application files
+\end{itemize}

@@ -1,0 +1,12 @@
+sequenceDiagram
+    participant User
+    participant Frontend
+    participant Backend
+    participant Database
+
+    User->>Frontend: Fills in credentials & Clicks Login
+    Frontend->>Backend: POST /api/login (credentials)
+    Backend->>Database: User.findOne({ email })
+    Database-->>Backend: User Document
+    Backend-->>Frontend: Success Response + JWT Token
+    Frontend-->>User: Redirects to Dashboard
